@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Görsel programlama ödev 2", "Görsel programlama ödev 2.csproj", "{D1ADFDCC-5093-40B4-9114-D797A391A579}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1ADFDCC-5093-40B4-9114-D797A391A579}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1ADFDCC-5093-40B4-9114-D797A391A579}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1ADFDCC-5093-40B4-9114-D797A391A579}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1ADFDCC-5093-40B4-9114-D797A391A579}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2D09701-142C-4C77-84BB-7EAF0CC56F7F}
+	EndGlobalSection
+EndGlobal
