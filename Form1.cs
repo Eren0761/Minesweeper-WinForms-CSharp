@@ -414,7 +414,7 @@ namespace Görsel_programlama_ödev_2
         private void btnYardım_Click(object sender, EventArgs e)
         {
             //Yardım butonuna basıldığında çıkan yazılar.//
-            string mesaj = "Yapımcı: Eren Engin Ağır-242701057\n" +
+            string mesaj = //"Yapımcı: Eren Engin Ağır-242701057\n" +//
                 "Nasıl oynanır?\n" +
                 "1-Seviye seçin\n" +
                 "2-İsminizi girin ve kişiyi kaydet butonuna basın\n" +
